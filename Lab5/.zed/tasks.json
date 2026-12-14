@@ -1,0 +1,12 @@
+[
+  {
+    "label": "Lab 5: Upload and build on Raspberry Pi",
+    "command": "scp ./boyer5.s mboyer@raspberrypi.local:Desktop/boyer5.s && ssh mboyer@raspberrypi.local 'cd ~/Desktop && gcc -g -o boyer5 boyer5.s'",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all"
+  },
+  {
+    "label": "Lab 5: GDB on Raspberry Pi",
+    "command": "ssh -t mboyer@raspberrypi.local 'cd ~/Desktop && exec gdb -q ./boyer5'"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "label": "Build and run ARM file on raspi",
+    "command": "scp \"$ZED_FILE\" \"raspi:/tmp/$ZED_FILENAME\" && ssh raspi \"cd /tmp && gcc -g -c -o '$ZED_STEM.o' '$ZED_FILENAME' && gcc -g -o '$ZED_STEM' '$ZED_STEM.o' && './$ZED_STEM'\"",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]
